@@ -1,15 +1,23 @@
-# Centercode AI Summit 2026 Recap
+# AI Summit 2026 Recap
 
-A single-file recap site for the Centercode AI Summit held on April 16, 2026, celebrating Centercode's 25th Anniversary.
+Single-page recap site for the Centercode AI Summit held on April 16, 2026, celebrating Centercode's 25th Anniversary. Captures key themes, insights, and highlights from six talks exploring the intersection of AI, product development, and human judgment.
 
-This site captures key themes, insights, and highlights from six talks exploring the intersection of AI, product development, and human judgment. Built as a self-contained HTML file optimized for GitHub Pages hosting.
+**Live site:** https://tunr.github.io/ai-summit-recap/
 
-**View the site:** Open `index.html` in a browser or deploy to GitHub Pages.
+## Project structure
 
-**Features:**
-- Dark, modern design matching the original summit aesthetic
-- Responsive layout for desktop and mobile
-- Expandable talk highlights and summaries
-- Speaker initials in colored circles
-- Smooth animations and transitions
-- No external dependencies (fonts loaded from Google Fonts)
+```
+index.html              Main site (inline CSS, no framework)
+build-highlights.js     Parses markdown → injects HTML into index.html
+02-highlights/          Markdown source files for each talk's highlights
+```
+
+## Editing highlights
+
+Talk highlights are authored in markdown under `02-highlights/`. Each file maps to a `<ul class="highlights-list" data-src="...">` element in `index.html` via its filename.
+
+To update content:
+
+1. Edit the relevant markdown file in `02-highlights/`
+2. Run `node build-highlights.js`
+3. Commit the updated `index.html`
