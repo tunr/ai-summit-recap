@@ -139,7 +139,7 @@
         }
 
         .hero p {
-            max-width: 580px;
+            max-width: 590px;
             margin: 0 auto;
             color: var(--text-secondary);
             font-size: 1.05rem;
@@ -149,7 +149,7 @@
 
         /* Container */
         .container {
-            max-width: 1100px;
+            max-width: 800px;
             margin: 0 auto;
             padding: 0 2rem;
         }
@@ -182,12 +182,15 @@
 
         /* Themes Section */
         .themes-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            display: flex;
+            flex-direction: column;
             gap: 1rem;
         }
 
         .theme-card {
+            display: flex;
+            align-items: center;
+            gap: 1.25rem;
             background: var(--bg-card);
             padding: 1.25rem 1.5rem;
             border-radius: var(--radius-sm);
@@ -204,25 +207,38 @@
             left: 0;
             width: 3px;
             height: 100%;
-            background: var(--accent-brand);
-            opacity: 0;
-            transition: opacity 0.25s ease;
+            opacity: 1;
         }
+
+        .theme-card:nth-child(1)::before { background: var(--accent-1); }
+        .theme-card:nth-child(2)::before { background: var(--accent-2); }
+        .theme-card:nth-child(3)::before { background: var(--accent-3); }
+        .theme-card:nth-child(4)::before { background: var(--accent-4); }
+        .theme-card:nth-child(5)::before { background: var(--accent-5); }
+
+        .theme-number {
+            font-size: 1.5rem;
+            font-weight: 700;
+            line-height: 1;
+            flex-shrink: 0;
+        }
+
+        .theme-card:nth-child(1) .theme-number { color: var(--accent-1); }
+        .theme-card:nth-child(2) .theme-number { color: var(--accent-2); }
+        .theme-card:nth-child(3) .theme-number { color: var(--accent-3); }
+        .theme-card:nth-child(4) .theme-number { color: var(--accent-4); }
+        .theme-card:nth-child(5) .theme-number { color: var(--accent-5); }
 
         .theme-card:hover {
             border-color: var(--border-hover);
             background: var(--bg-elevated);
-            transform: translateY(-1px);
+            transform: translateX(4px);
             box-shadow: var(--shadow-sm);
-        }
-
-        .theme-card:hover::before {
-            opacity: 1;
         }
 
         .theme-card p {
             color: var(--text-primary);
-            font-size: 0.95rem;
+            font-size: 1.05rem;
             font-weight: 500;
             line-height: 1.5;
         }
@@ -481,7 +497,7 @@
         }
 
         /* Responsive Design */
-        @media (max-width: 768px) {
+        @media (max-width: 800px) {
             .hero {
                 padding: 4rem 1.5rem 3.5rem;
                 min-height: 360px;
@@ -533,7 +549,7 @@
             }
 
             .themes-grid {
-                grid-template-columns: 1fr;
+                max-width: 100%;
             }
         }
 
@@ -560,8 +576,9 @@
             <p>
             <!-- Centercode brought together leading product voices to 
             explore the intersection of AI, product development, and human judgment. -->
-            This recap captures the key themes, insights, and breakthroughs from a day 
-            that redefined what's possible when great product thinking meets AI-native capabilities.</p>
+            Key themes, insights, and breakthroughs from a day 
+            that redefined what's possible when great product thinking meets AI-native capabilities.
+            </p>
         </div>
     </div>
 
@@ -572,18 +589,23 @@
             <p class="section-subtitle">Five patterns that emerged across every session</p>
             <div class="themes-grid">
                 <div class="theme-card">
+                    <span class="theme-number">01</span>
                     <p>Speed Without Direction Is Dangerous</p>
                 </div>
                 <div class="theme-card">
+                    <span class="theme-number">02</span>
                     <p>The Human Element Remains Critical</p>
                 </div>
                 <div class="theme-card">
+                    <span class="theme-number">03</span>
                     <p>Product and Engineering Are Converging</p>
                 </div>
                 <div class="theme-card">
+                    <span class="theme-number">04</span>
                     <p>Taste and Judgment Are the New Scarce Resources</p>
                 </div>
                 <div class="theme-card">
+                    <span class="theme-number">05</span>
                     <p>AI Adoption Is Personal and Gradual</p>
                 </div>
             </div>
