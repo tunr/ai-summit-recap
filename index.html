@@ -422,29 +422,52 @@
             list-style: none;
         }
 
-        .highlights-list li {
-            margin-bottom: 0.85rem;
+        .highlights-list > li {
+            margin-bottom: 1rem;
             padding-left: 1.25rem;
             position: relative;
-            color: var(--text-secondary);
             line-height: 1.7;
             font-size: 0.925rem;
         }
 
-        .highlights-list li:last-child {
+        .highlights-list > li:last-child {
             margin-bottom: 0;
         }
 
-        .highlights-list li::before {
+        .highlights-list > li::before {
             content: "";
             position: absolute;
             left: 0;
-            top: 0.65em;
-            width: 5px;
-            height: 5px;
-            border-radius: 50%;
+            top: 0.6em;
+            width: 6px;
+            height: 6px;
             background: var(--accent-brand);
             opacity: 0.7;
+        }
+
+        .highlight-lead {
+            display: block;
+            color: var(--text-primary);
+            font-weight: 600;
+            line-height: 1.5;
+            margin-bottom: 0.2rem;
+        }
+
+        .highlight-body {
+            display: block;
+            color: var(--text-secondary);
+            font-weight: 400;
+        }
+
+        .highlight-sublist {
+            margin-top: 0.4rem;
+            padding-left: 1.25rem;
+            color: var(--text-secondary);
+            font-weight: 400;
+        }
+
+        .highlight-sublist li {
+            margin-bottom: 0.2rem;
         }
 
         .summary-text {
@@ -640,14 +663,53 @@
                         <details>
                             <summary>Highlights <span class="chevron">▾</span></summary>
                             <div class="details-content">
-                                <ul class="highlights-list">
-                                    <li>AI is both amazing and dangerous — Luke was refreshingly honest. Job losses are real, creative theft is real, environmental costs are real. But the opportunity is once-in-a-generation and you can't put the toothpaste back in the tube.</li>
-                                    <li>The "Scale by Electricity" initiative — Centercode's new operating model: every employee is now a player-coach managing a virtual team of AI agents. Your value = the aggregate output of your human + AI team.</li>
-                                    <li>Three conversations that changed everything — Within 36 hours, Luke heard: (1) a tech CEO expects zero human customers within 2 years, (2) Chris Grader demoed a marketing agent with its own OKRs and tool access, (3) a friend showed an inbox-shadowing agent that creates a job that never existed before.</li>
-                                    <li>Four critical skills for the AI era: Communication (prompting + translating), Curiosity (willingness to explore), Critical Thinking (good is easy now, great is where skill matters), and Taste/Creativity (knowing what "great" looks like).</li>
-                                    <li>Productivity dip is normal — Expect your output to drop initially as you learn. Then it climbs — with no ceiling in sight.</li>
-                                    <li>Stop consuming AI content, start doing — Luke deliberately stopped YouTube/Reddit AI learning and went deep in one lane instead of being a jack-of-all-trades.</li>
-                                    <li>The printing press analogy — "The printing press enabled both the scientific revolution and centuries of propaganda. AI is just doing it much, much faster."</li>
+                                <ul class="highlights-list" data-src="Summit - Luke Intro">
+                                    <li>
+                                        <strong class="highlight-lead">AI is both amazing and dangerous.</strong>
+                                        <span class="highlight-body">Luke was refreshingly honest. Job losses are real, creative theft is real, environmental costs are real. But the opportunity is once-in-a-generation and you can't put the toothpaste back in the tube. Ride the wave or get left behind.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">The &quot;Scale by Electricity&quot; initiative.</strong>
+                                        <span class="highlight-body">Centercode's new operating model: every employee is now a player-coach managing a virtual team of AI agents. Your value is the aggregate output of your human + AI team. When roles open up, the first question is: agent or human?</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Three conversations that changed everything.</strong>
+                                        <span class="highlight-body">Within 36 hours, Luke heard:</span>
+                                        <ol class="highlight-sublist">
+                                            <li>A tech CEO expects zero human customers within 2 years. Software will serve agents.</li>
+                                            <li>Chris Grader demoed a marketing agent with its own OKRs and tool access.</li>
+                                            <li>A friend showed an inbox-shadowing agent that creates a job that never existed before.</li>
+                                        </ol>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Four critical skills for the AI era.</strong>
+                                        <ol class="highlight-sublist">
+                                            <li>Communication: prompting and translating</li>
+                                            <li>Curiosity: willingness to explore</li>
+                                            <li>Critical Thinking: good is easy now, great is where skill matters</li>
+                                            <li>Taste/Creativity: knowing what &quot;great&quot; looks like</li>
+                                        </ol>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">&quot;I never had to not know anything ever again.&quot;</strong>
+                                        <span class="highlight-body">The most powerful personal shift: real-time learning eliminated CEO imposter syndrome across unfamiliar domains.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Productivity dip is normal.</strong>
+                                        <span class="highlight-body">Expect your output to drop initially as you learn. Then it climbs, with no ceiling in sight. The key is pushing through that valley.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Stop consuming AI content, start doing.</strong>
+                                        <span class="highlight-body">Luke deliberately stopped YouTube/Reddit AI learning and went deep in one lane instead of being a jack-of-all-trades. Hands-on beats theory.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">AI adoption is deeply personal.</strong>
+                                        <span class="highlight-body">Different for everyone based on background, personality, and role. Don't force a single path. Let people find what clicks for them.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">The printing press analogy.</strong>
+                                        <span class="highlight-body">&quot;The printing press enabled both the scientific revolution and centuries of propaganda. AI is just doing it much, much faster.&quot; That's what makes this moment both uncomfortable and exciting.</span>
+                                    </li>
                                 </ul>
                             </div>
                         </details>
@@ -673,14 +735,51 @@
                         <details>
                             <summary>Highlights <span class="chevron">▾</span></summary>
                             <div class="details-content">
-                                <ul class="highlights-list">
-                                    <li>The #1 thing you can do for your product team: give them direct access to customers.</li>
-                                    <li>Output vs. Outcome thinking: If you're measuring success by shipping dates and feature counts, you're output-focused. Measure customer outcomes instead.</li>
-                                    <li>The Etsy lesson: They optimized for getting merchants onboarded fast (output). Result: lots of unhappy merchants who couldn't sell. Shifting to help merchants invest in quality drove dramatically more revenue with fewer but happier sellers.</li>
-                                    <li>Three pillars of product maturity: (1) Practices/Competencies, (2) Mindset, (3) Resources.</li>
-                                    <li>AI readiness is a vertical layer, not a separate category — it shapes how you think, what skills you need, and what infrastructure you require.</li>
-                                    <li>The 360-degree diagnostic is the real power move — overlay product, engineering, sales, and leadership views to surface the actual gaps.</li>
-                                    <li>Use AI to maintain customer context even when you can't do direct research — automated listening posts that summarize support tickets and community sentiment daily.</li>
+                                <ul class="highlights-list" data-src="Summit - Vidya">
+                                    <li>
+                                        <strong class="highlight-lead">&quot;Have every person write down what customer problem they're solving. We have never once had a team say exactly the same thing.&quot;</strong>
+                                        <span class="highlight-body">Tiny divergences in problem framing lead to wildly different solutions. With AI making building instant, this alignment gap is more dangerous than ever.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Give your product team direct access to customers.</strong>
+                                        <span class="highlight-body">Vidya was emphatic: this single change has the biggest impact. Many organizations still have product teams that can't talk to customers directly.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Output vs. Outcome thinking.</strong>
+                                        <span class="highlight-body">If you're measuring success by shipping dates and feature counts, you're output-focused. Measure customer outcomes instead: retention, NPS, engagement, revenue per user.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">The Etsy lesson.</strong>
+                                        <span class="highlight-body">They optimized for getting merchants onboarded fast (output). Result: lots of unhappy merchants who couldn't sell. The real insight: successful merchants had great photos and descriptions. Shifting to help merchants invest in quality (longer onboarding, but better outcomes) drove dramatically more revenue with fewer but happier sellers.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Three pillars of product maturity.</strong>
+                                        <ol class="highlight-sublist">
+                                            <li>Practices/Competencies: can you do the work?</li>
+                                            <li>Mindset: do you think customer-first naturally?</li>
+                                            <li>Resources: do you have the infrastructure (customer access, strategy alignment, cross-functional connectivity)?</li>
+                                        </ol>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">AI readiness is a vertical layer, not a separate category.</strong>
+                                        <span class="highlight-body">It shapes how you think (mindset), what skills you need (practices), and what infrastructure you require (resources). Teams that resist AI often lack understanding of why it matters, not just how to use it.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">The 360-degree diagnostic is the real power move.</strong>
+                                        <span class="highlight-body">Product sees green. Engineering says &quot;I don't understand what outcomes you're talking about.&quot; Sales doesn't see how strategy connects. Leadership thinks everything is aligned. Overlaying these views surfaces the actual conversations that need to happen.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Large finance company case study.</strong>
+                                        <span class="highlight-body">Hundreds of PMs mandated to be &quot;customer centric.&quot; The diagnostic showed they didn't understand why it mattered, not just how to do it. Fix: PM shadowing programs, practice communities, consistent problem framing. Took 12-18 months across the whole company.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Use AI to maintain customer context even when you can't do direct research.</strong>
+                                        <span class="highlight-body">Automated listening posts that summarize support tickets, community sentiment, and feedback daily, keeping PMs connected to customer reality.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">&quot;Everyone becomes an innovator now, but it's more important than ever to think about the goals and the customer outcome.&quot;</strong>
+                                        <span class="highlight-body">Speed without direction is just faster waste.</span>
+                                    </li>
                                 </ul>
                             </div>
                         </details>
@@ -706,16 +805,55 @@
                         <details>
                             <summary>Highlights <span class="chevron">▾</span></summary>
                             <div class="details-content">
-                                <ul class="highlights-list">
-                                    <li>AI killed 90% of Centercode's organic traffic. 20 years of content marketing wiped out by ChatGPT, AI search overviews, and content farms.</li>
-                                    <li>Response: build interactive AI-powered tools instead of static content. Embed 25 years of expertise into experiences users engage with directly.</li>
-                                    <li>"Just build it" beat "let's pitch it." 15 minutes before a company kickoff, Rob convinced the team to skip the presentation and build a working demo instead.</li>
-                                    <li>50+ apps built in 2 weeks through paired PM-engineer teams. The initiative built AI muscle memory across the entire company.</li>
-                                    <li>~50% of apps got killed or refactored. Code quality was surprisingly good. Product quality was the blind spot.</li>
-                                    <li>After the rebuild: 31% visitor increase, strong upward trend in Google referral traffic.</li>
-                                    <li>1.5 people run the entire Labs product. Rob (PM) + partial engineering. Design system and AI tools provide the rest.</li>
-                                    <li>PMs now merge to main. "If I merge a bug to the homepage, that's my ass."</li>
-                                    <li>Dashboards are dead; conversations are in — Rob talks to AI agents with access to analytics logs.</li>
+                                <ul class="highlights-list" data-src="Summit - Rob">
+                                    <li>
+                                        <strong class="highlight-lead">AI killed 90% of Centercode's organic traffic.</strong>
+                                        <span class="highlight-body">20 years of content marketing wiped out by ChatGPT, AI search overviews, and content farms. The #1 lead generation engine just stopped working.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Build interactive AI-powered tools instead of static content.</strong>
+                                        <span class="highlight-body">Embed 25 years of expertise into experiences users engage with directly, rather than blog posts AI can repackage.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">&quot;Just build it&quot; beat &quot;let's pitch it.&quot;</strong>
+                                        <span class="highlight-body">15 minutes before a company kickoff, Rob convinced the team to skip the presentation and build a working demo instead. Three people, 3-4 hours, in a corner on laptops. The competition it sparked drove quality and speed.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">50+ apps built in 2 weeks.</strong>
+                                        <span class="highlight-body">Paired PM-engineer teams across the organization. Key tech stack: Vercel (V0), Supabase, Neon Postgres. The initiative built AI muscle memory across the entire company.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">~50% of apps got killed or refactored.</strong>
+                                        <span class="highlight-body">Code quality was surprisingly good. Product quality was the blind spot. People forgot to ask &quot;are we solving a real problem?&quot; Speed without product discipline is waste.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">AI is probabilistic; design systems are deterministic.</strong>
+                                        <span class="highlight-body">Sandwich AI output between strict component libraries and design rules to keep things on track. No bespoke UI elements allowed.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Maintenance was a nightmare initially.</strong>
+                                        <span class="highlight-body">Individual Vercel deployments, iframe hacks, vulnerability patches across dozens of apps. They rebuilt everything as a monorepo with shared components.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">After the rebuild: 31% visitor increase.</strong>
+                                        <span class="highlight-body">Strong upward trend in Google referral traffic. The metric that actually matters (people finding them through search) is heading in the right direction.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">1.5 people run the entire Labs product.</strong>
+                                        <span class="highlight-body">Rob (PM) + partial engineering. The design system and AI tools provide the rest.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">PMs now merge to main.</strong>
+                                        <span class="highlight-body">Uncomfortable at first, but it creates real accountability. &quot;If I merge a bug to the homepage, that's my ass.&quot;</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Dashboards are dead; conversations are in.</strong>
+                                        <span class="highlight-body">Rob talks to AI agents with access to analytics logs instead of building dashboards. Goal-oriented questions, not static charts.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">&quot;Version 1 is fast. Version 1 is what not to do. Don't skip version 1.&quot;</strong>
+                                        <span class="highlight-body">Build first, learn, then rebuild. You'll learn 90% of what you need for v2 by building v1.</span>
+                                    </li>
                                 </ul>
                             </div>
                         </details>
@@ -741,12 +879,38 @@
                         <details>
                             <summary>Highlights <span class="chevron">▾</span></summary>
                             <div class="details-content">
-                                <ul class="highlights-list">
-                                    <li>AI slashed feedback triage from 15-20 minutes to 1-3 minutes per submission.</li>
-                                    <li>Five-layer AI processing pipeline: (1) auto-translation + grammar cleanup, (2) classification and priority scoring, (3) duplicate/similarity detection, (4) automated device log collection, (5) environmental analytics. All within ~5 seconds.</li>
-                                    <li>AI categorization enables macro-level prioritization — the team sees top issue categories across a release and focuses accordingly.</li>
-                                    <li>Human review stays in the loop — AI processes and summarizes, but a human does the final review.</li>
-                                    <li>Transparency with testers — AI-generated responses are labeled as such. Testers know when they're interacting with automation vs. a human.</li>
+                                <ul class="highlights-list" data-src="Summit - Jacob">
+                                    <li>
+                                        <strong class="highlight-lead">AI slashed feedback triage from 15-20 minutes to 1-3 minutes per submission.</strong>
+                                        <span class="highlight-body">An enormous efficiency gain for a 2,000-person company competing with giants.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Five-layer AI processing pipeline.</strong>
+                                        <span class="highlight-body">All within ~5 seconds of submission:</span>
+                                        <ol class="highlight-sublist">
+                                            <li>Auto-translation to English + grammar cleanup</li>
+                                            <li>Classification and priority scoring</li>
+                                            <li>Duplicate/similarity detection across the database</li>
+                                            <li>Automated device log collection</li>
+                                            <li>Environmental analytics (Wi-Fi setup, network config, connected devices)</li>
+                                        </ol>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">The customer should only need to say &quot;I have feedback.&quot;</strong>
+                                        <span class="highlight-body">Everything else (product ID, software version, device logs, environment data) is collected automatically. Feedback should feel like stepping onto an escalator, not climbing a mountain.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">AI categorization enables macro-level prioritization.</strong>
+                                        <span class="highlight-body">Instead of guessing what to focus on, the team can see the top 3 issue categories across a release and focus resources accordingly.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Human review stays in the loop.</strong>
+                                        <span class="highlight-body">AI processes and summarizes, but a human does the final review. Jacob's taxi dispatcher anecdote drove this home: fully automated customer interactions still break in edge cases.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Transparency with testers.</strong>
+                                        <span class="highlight-body">AI-generated responses are labeled as such. Testers know when they're interacting with automation vs. a human.</span>
+                                    </li>
                                 </ul>
                             </div>
                         </details>
@@ -772,14 +936,39 @@
                         <details>
                             <summary>Highlights <span class="chevron">▾</span></summary>
                             <div class="details-content">
-                                <ul class="highlights-list">
-                                    <li>Figma is dead (for them) — zero design files created for the last 6 features. Brad downloads live platform pages, feeds them to Claude, and generates interactive prototypes in minutes.</li>
-                                    <li>Non-technical product people can now prototype directly — Brad has never written code but produces functional, inspectable prototypes.</li>
-                                    <li>AI-powered feedback splitting ships Monday — testers submit raw "spaghetti" feedback and AI automatically detects, categorizes, and creates separate submissions.</li>
-                                    <li>Code-connected AI turned day-long investigations into minutes — a support question went from "wait a day for a developer" to "answered and ticketed by 9:17 AM."</li>
-                                    <li>Customer-driven roadmap via AI — Brad emailed customers asking for wishes, used AI to categorize responses, and the roadmap is directly driven by actual customer requests for the first time.</li>
-                                    <li>AI's creative limitation: it won't generate breakthrough designs from scratch. But give it direction and it excels at executing.</li>
-                                    <li>A customer in the audience confirmed: visible improvement in platform deliverables over the past 3-6 months.</li>
+                                <ul class="highlights-list" data-src="Summit - Brad">
+                                    <li>
+                                        <strong class="highlight-lead">Figma is dead (for them).</strong>
+                                        <span class="highlight-body">Zero design files created for the last 6 features. Brad downloads live platform pages, feeds them to Claude, and generates interactive prototypes in minutes instead of weeks.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">&quot;Is this what you meant?&quot; disappeared.</strong>
+                                        <span class="highlight-body">The single biggest win. Engineers stopped asking clarifying questions because the prototype IS the specification. This previously plagued every handoff.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Non-technical product people can now prototype directly.</strong>
+                                        <span class="highlight-body">Brad has never written a line of code, but he's producing functional, inspectable prototypes that serve as the developer's source of truth.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">AI-powered feedback splitting ships Monday.</strong>
+                                        <span class="highlight-body">Testers submit raw &quot;spaghetti&quot; feedback (3 issues, 2 ideas, 1 praise in one blob), and AI automatically detects, categorizes, and creates separate submissions. Testers just write naturally.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Code-connected AI turned day-long investigations into minutes.</strong>
+                                        <span class="highlight-body">A support question about a file title character limit went from &quot;ask a developer, wait a day, create a ticket&quot; to &quot;ask Claude, get the answer, create a detailed Jira ticket by 9:17 AM.&quot;</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Customer-driven roadmap via AI.</strong>
+                                        <span class="highlight-body">Brad emailed customers asking for all their wishes, used AI to categorize responses, and the current roadmap is directly driven by actual customer requests for the first time.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">AI's creative limitation.</strong>
+                                        <span class="highlight-body">It won't independently generate breakthrough designs from scratch. But give it direction (even a hand-drawn sketch) and it excels at executing on that vision.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">A customer in the audience confirmed.</strong>
+                                        <span class="highlight-body">Visible improvement in platform deliverables over the past 3-6 months. The internal AI transformation is showing up externally.</span>
+                                    </li>
                                 </ul>
                             </div>
                         </details>
@@ -805,17 +994,55 @@
                         <details>
                             <summary>Highlights <span class="chevron">▾</span></summary>
                             <div class="details-content">
-                                <ul class="highlights-list">
-                                    <li>The old software factory was designed for scarce human attention. Tickets, sprints, ceremonies, code reviews — all exist because human labor was expensive.</li>
-                                    <li>Cargo cult warning: Don't confuse the rituals for the results. Bolting AI copilots onto existing workflows is the equivalent of building fake airstrips.</li>
-                                    <li>The copilot era is a red herring — a transitionary phase, not the destination.</li>
-                                    <li>Three new physics of software: (1) Disposable Intelligence — generate 15 variations, throw 14 away, (2) Scale with Electricity — add compute, not people, (3) Taste is what's left.</li>
-                                    <li>AI capability doubles every 88 days on a log-linear curve. By the time you redesign your workflow, the AI has moved past it.</li>
-                                    <li>Company A vs. Company B: A = humans assisted by AI (10x). B = AI enabled by humans, attached to the frontier (potentially much more).</li>
-                                    <li>The new SDLC: Aim → Search → Prove → Ship → Sense. "Search" replaces "Build." "Sense" closes the loop with AI monitoring production.</li>
-                                    <li>Real example: auto-fixing production bugs. Sentry detects → Linear ticket → code agent fixes → auto-merges. One fix resolved a 6-day engineering problem.</li>
-                                    <li>7.1 million tokens used in one day at his company. Solving problems autonomously.</li>
-                                    <li>Taste comes from being closest to the customer. "If anecdotes and data disagree, it's a data problem."</li>
+                                <ul class="highlights-list" data-src="Summit - Brennon">
+                                    <li>
+                                        <strong class="highlight-lead">The old software factory was designed for scarce human attention.</strong>
+                                        <span class="highlight-body">Tickets, sprints, ceremonies, code reviews exist because human labor was expensive and error-prone. AI changes that fundamental constraint.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Cargo cult warning.</strong>
+                                        <span class="highlight-body">Don't confuse the rituals for the results. Bolting AI copilots onto existing workflows is the equivalent of building fake airstrips and hoping cargo arrives. The processes themselves need rethinking.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">The copilot era is a red herring.</strong>
+                                        <span class="highlight-body">A transitionary phase like skeuomorphic iPhone design (yellow notepad = Notes app). Useful for bridging, but not the destination. Don't over-invest in optimizing it.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Three new physics of software.</strong>
+                                        <ol class="highlight-sublist">
+                                            <li>Disposable Intelligence: generate 15 variations, throw 14 away. Exploration is cheap.</li>
+                                            <li>Scale with Electricity: add compute, not people. Scale up and down instantly.</li>
+                                            <li>Taste is what's left: when &quot;good enough&quot; is free, knowing what &quot;great&quot; looks like becomes the scarce resource.</li>
+                                        </ol>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">AI capability doubles every 88 days.</strong>
+                                        <span class="highlight-body">On a log-linear curve, by the time you redesign your workflow (~120 days), the AI has already moved past where you optimized for. You're always behind.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Company A vs. Company B.</strong>
+                                        <span class="highlight-body">A = humans assisted by AI (10x). B = AI enabled by humans, attached to the frontier curve (potentially much more). B is being founded right now.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">The new SDLC is a loop: Aim, Search, Prove, Ship, Sense.</strong>
+                                        <span class="highlight-body">&quot;Aim&quot; (defining what great looks like) matters 10x more now. &quot;Search&quot; replaces &quot;Build&quot; because solutions exist and you're finding them. &quot;Sense&quot; closes the loop: AI monitors production and auto-fixes before customers notice.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Real example: auto-fixing production bugs.</strong>
+                                        <span class="highlight-body">Sentry detects error, auto-creates Linear ticket, code agent attempts fix, replicates bug in browser, verifies fix, creates PR, automated review, auto-merges. One fix resolved a 6-day engineering problem.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">7.1 million tokens used in one day.</strong>
+                                        <span class="highlight-body">At market rate that's $17K, but the actual cost is a fraction. And it's solving problems autonomously.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">&quot;If you're optimizing today's processes for today's AI, you're already behind.&quot;</strong>
+                                        <span class="highlight-body">The frontier moves faster than organizations can adapt. The advantage goes to those who can absorb capability gains fastest.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Taste comes from being closest to the customer.</strong>
+                                        <span class="highlight-body">Not from theory, but from turning enough real customer conversations into gut-level intuition. &quot;If anecdotes and data disagree, it's a data problem.&quot;</span>
+                                    </li>
                                 </ul>
                             </div>
                         </details>
@@ -841,19 +1068,68 @@
                         <details>
                             <summary>Highlights <span class="chevron">▾</span></summary>
                             <div class="details-content">
-                                <ul class="highlights-list">
-                                    <li>User Volley is Centercode's entirely new, AI-first product validation platform — built from the ground up, representing 25 years of lessons learned. First public reveal at this summit.</li>
-                                    <li>They abandoned a multi-year codebase refactoring to build this instead. Luke's logic: if refactoring is hard now, in 12-18 months AI will handle it better.</li>
-                                    <li>Synthetic + human participants, together. AI-generated synthetic testers with customizable personas complete surveys and provide feedback alongside real users.</li>
-                                    <li>Three levels of AI autonomy: (1) No AI, (2) AI suggests / human approves, (3) Full autopilot. Configurable per-project, per-phase, per-resource.</li>
-                                    <li>Project creation from a single sentence: describe what you want and it scaffolds phases, creates 48+ resources automatically.</li>
-                                    <li>Universal feedback ingestion: surveys, website widgets, Slack channels, Reddit scraping, API integrations — all classified and routed automatically.</li>
-                                    <li>True multilingual testing — create in any language, testers participate in theirs, translation is automatic.</li>
-                                    <li>Video intelligence: query recordings with natural language and get auto-generated compilation clips.</li>
-                                    <li>Cross-project insights finally possible — insight types at the program level enable cross-project analytics.</li>
-                                    <li>Built-in fulfillment, gamification, messaging, and device cloud.</li>
-                                    <li>Existing platform isn't going anywhere. Current customers migrate when ready, no additional cost.</li>
-                                    <li>Timeline: Beta opening now. GA planned for Q4 2026.</li>
+                                <ul class="highlights-list" data-src="Summit - Luke UserVolley">
+                                    <li>
+                                        <strong class="highlight-lead">User Volley is Centercode's entirely new, AI-first product validation platform.</strong>
+                                        <span class="highlight-body">Built from the ground up, representing 25 years of lessons learned. First public reveal at this summit.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">They abandoned a multi-year codebase refactoring.</strong>
+                                        <span class="highlight-body">Luke's logic: if refactoring is hard now, in 12-18 months AI will handle it far better. Don't invest in manual work when the tools are about to change everything.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Synthetic + human participants, together.</strong>
+                                        <span class="highlight-body">AI-generated synthetic testers with customizable personas complete surveys, test products, and provide feedback alongside real human users. Full chain-of-thought visibility into synthetic behavior.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Three levels of AI autonomy.</strong>
+                                        <span class="highlight-body">Configurable per-project, per-phase, per-resource, and per-communication channel. Trust is earned, not assumed.</span>
+                                        <ol class="highlight-sublist">
+                                            <li>No AI</li>
+                                            <li>AI suggests / human approves</li>
+                                            <li>Full autopilot</li>
+                                        </ol>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">&quot;Anything a human can do, the agent can do too.&quot;</strong>
+                                        <span class="highlight-body">Every action in the platform has an agent equivalent. Users choose where they want AI involvement.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Project creation from a single sentence.</strong>
+                                        <span class="highlight-body">Tell it &quot;run a 6-week beta test of a new Bluetooth headset for North America and Europe&quot; and it selects blueprints, loads best practices, scaffolds phases, creates 48+ resources (surveys, assignments, communications) automatically.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Universal feedback ingestion.</strong>
+                                        <span class="highlight-body">Surveys, direct submissions, website widgets, Slack channels, Reddit scraping, API integrations. All funneled through an insight engine that classifies, deduplicates, and routes automatically.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">True multilingual testing.</strong>
+                                        <span class="highlight-body">Create in any language, testers participate in their language, everyone collaborates natively. Translation is automatic throughout.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Video intelligence.</strong>
+                                        <span class="highlight-body">Query video recordings with natural language (&quot;show me every frustrated unboxing moment&quot;) and get auto-generated compilation clips.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Cross-project insights finally possible.</strong>
+                                        <span class="highlight-body">Insight types live at the program level and inherit into projects, enabling the cross-project analytics and deduplication customers have wanted for years.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Built-in fulfillment, gamification, messaging, and device cloud.</strong>
+                                        <span class="highlight-body">Physical shipment tracking, badges/achievements, in-platform communication, and a database of millions of products for tester profiling and recruiting.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Existing platform isn't going anywhere.</strong>
+                                        <span class="highlight-body">Current customers migrate when ready, no additional cost, full grandfathering. The old platform stays under active development.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Timeline: Beta opening now. GA planned for Q4 2026.</strong>
+                                        <span class="highlight-body">Significant launch discounts for early adopters.</span>
+                                    </li>
+                                    <li>
+                                        <strong class="highlight-lead">Four market pressures driving this.</strong>
+                                        <span class="highlight-body">Team compression, role collapse, AI-driven engineering risk, and novel AI-powered user experiences. Smaller teams + more responsibility + unproven processes = need for smarter tools.</span>
+                                    </li>
                                 </ul>
                             </div>
                         </details>
